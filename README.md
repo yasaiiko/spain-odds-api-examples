@@ -60,7 +60,7 @@ league, start, home, away, bookmaker, market (1x2 | ou2.5), selection (1/X/2 | o
 odds, opening, moves, pinnacle_fair_prob, ev, data_updated_at
 ```
 
-`ev = odds × pinnacle_fair_prob − 1`, where the fair probability comes from Pinnacle's latest prices with the margin removed by multiplicative normalisation. For Betfair Exchange, EV is net of the 5% commission.
+`ev = odds × pinnacle_fair_prob − 1`, where the fair probability comes from Pinnacle's latest prices with the margin removed by the power method (each implied probability raised to the exponent k that makes them sum to 1), which doesn't overstate long shots the way plain multiplicative normalisation does. For Betfair Exchange, EV is net of the 5% commission.
 
 <details>
 <summary><b>Coverage</b></summary>
