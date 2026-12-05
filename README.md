@@ -7,6 +7,7 @@
 
 <br>
 
+[![spainodds.com](https://img.shields.io/badge/spainodds.com-live%20JSON%20feed-14967A?style=flat-square)](https://spainodds.com/?utm_source=github)
 [![Apify Actor](https://img.shields.io/badge/Apify-Actor-97d700?style=flat-square&logo=apify&logoColor=white)](https://apify.com/Yakk000/spain-odds-pinnacle-value)
 [![Python](https://img.shields.io/badge/Python-examples-3776ab?style=flat-square&logo=python&logoColor=white)](requirements.txt)
 [![License: MIT](https://img.shields.io/badge/License-MIT-lightgrey?style=flat-square)](LICENSE)
@@ -19,6 +20,9 @@
 </picture>
 
 </div>
+
+> [!NOTE]
+> **Want a live feed instead of Actor runs?** [spainodds.com](https://spainodds.com/?utm_source=github) is a private JSON API with pre-match odds from 11 Spanish-licensed bookmakers for LaLiga, LaLiga Hypermotion, Liga ACB and EuroLeague, captured every 2 minutes in the 72 h before kick-off on Pro. Plans start at €49/month and every plan starts with a free 7-day key. [Docs](https://spainodds.com/docs/?utm_source=github) · [Pricing](https://spainodds.com/pricing/?utm_source=github)
 
 Python examples for the **[Spanish Bookmakers Odds API](https://apify.com/Yakk000/spain-odds-pinnacle-value)** on Apify: pre-match odds from William Hill, Betway, bwin, Tonybet, LeoVegas, Paf, Bet777, Yaass, Sportium, Marca Apuestas and Versus, plus Betfair Exchange Spain, de-vigged against **Pinnacle** and refreshed at least every 30 minutes.
 
@@ -34,6 +38,16 @@ python value_bets.py --min-ev 0.03 --league la_liga
 > On Windows PowerShell, use `$env:APIFY_TOKEN="..."` instead of `export`.
 
 The Actor is pay per result (about $1.50 per 1,000 rows). Each example caps its rows with `maxResults`, so a run costs cents.
+
+## 🟢 Live JSON feed (spainodds.com)
+
+No runs to start: poll one URL with your private token and get every match with its latest odds and full capture history.
+
+```bash
+curl --compressed "https://api.spainodds.com/<TOKEN>/records/index"
+```
+
+Request a free 7-day key at [spainodds.com](https://spainodds.com/?utm_source=github). Fields and polling rules: [docs](https://spainodds.com/docs/?utm_source=github).
 
 ## 🧰 Examples
 
