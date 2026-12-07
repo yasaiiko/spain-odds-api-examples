@@ -1,0 +1,35 @@
+# Spain Odds: free daily odds pages for Spanish bookmakers
+
+> Free pages, updated daily, comparing odds from 12 Spanish-licensed bookmakers with Pinnacle's no-vig line: value bets with EV, best odds per match, Betfair Exchange back and lay, Polymarket vs Pinnacle, and a public track record of every alert with its closing line value (CLV). English and Spanish. Data only, no betting advice. 18+.
+
+## Main pages
+- [Today's value bets](https://yasaiiko.github.io/spain-odds-api-examples/): Spanish bookmakers vs Pinnacle
+- [Value bets de hoy](https://yasaiiko.github.io/spain-odds-api-examples/es/): Spanish version
+- [Best odds today](https://yasaiiko.github.io/spain-odds-api-examples/best-odds/) · [Mejores cuotas hoy](https://yasaiiko.github.io/spain-odds-api-examples/es/mejores-cuotas/)
+- [Betfair Exchange odds](https://yasaiiko.github.io/spain-odds-api-examples/betfair-exchange-odds/)
+- [Polymarket vs Pinnacle](https://yasaiiko.github.io/spain-odds-api-examples/polymarket-vs-pinnacle/)
+- [CLV track record (historial de avisos)](https://yasaiiko.github.io/spain-odds-api-examples/es/historial-clv/)
+- [LaLiga value bets](https://yasaiiko.github.io/spain-odds-api-examples/la-liga/)
+- [LaLiga 2 value bets](https://yasaiiko.github.io/spain-odds-api-examples/segunda/)
+- [Premier League value bets](https://yasaiiko.github.io/spain-odds-api-examples/premier-league/)
+- [Championship value bets](https://yasaiiko.github.io/spain-odds-api-examples/championship/)
+- [Serie A value bets](https://yasaiiko.github.io/spain-odds-api-examples/serie-a/)
+- [Bundesliga value bets](https://yasaiiko.github.io/spain-odds-api-examples/bundesliga/)
+- [Ligue 1 value bets](https://yasaiiko.github.io/spain-odds-api-examples/ligue-1/)
+- [Eredivisie value bets](https://yasaiiko.github.io/spain-odds-api-examples/eredivisie/)
+- [Primeira Liga value bets](https://yasaiiko.github.io/spain-odds-api-examples/primeira-liga/)
+- [Champions League value bets](https://yasaiiko.github.io/spain-odds-api-examples/champions-league/)
+- [Europa League value bets](https://yasaiiko.github.io/spain-odds-api-examples/europa-league/)
+- [Conference League value bets](https://yasaiiko.github.io/spain-odds-api-examples/conference-league/)
+- [Copa del Rey value bets](https://yasaiiko.github.io/spain-odds-api-examples/copa-del-rey/)
+- [ATP tennis value bets](https://yasaiiko.github.io/spain-odds-api-examples/tenis-atp/)
+- [WTA tennis value bets](https://yasaiiko.github.io/spain-odds-api-examples/tenis-wta/)
+- [NBA value bets](https://yasaiiko.github.io/spain-odds-api-examples/nba/)
+- [EuroLeague value bets](https://yasaiiko.github.io/spain-odds-api-examples/euroliga/)
+- [Liga ACB value bets](https://yasaiiko.github.io/spain-odds-api-examples/acb/)
+
+## Full data
+- [Spain Odds API](https://spainodds.com/): live pre-match odds as JSON from up to 11 Spanish-licensed bookmakers (LaLiga, LaLiga Hypermotion, Liga ACB, EuroLeague). Plans from EUR 49/month with a free 7-day trial. Docs: https://spainodds.com/docs/
+- [Historical odds and line movement on Apify](https://apify.com/Yakk000/spain-odds-history-dataset): every odds change since 20 Oct 2026
+- [Betfair in-play history on Apify](https://apify.com/yakk000/betfair-inplay-odds-history)
+- Code examples: https://github.com/yasaiiko/spain-odds-api-examples
