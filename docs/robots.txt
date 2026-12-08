@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://yasaiiko.github.io/spain-odds-api-examples/sitemap.xml
+Sitemap: https://yasaiiko.github.io/spain-odds-api-examples/sitemap-main.xml
