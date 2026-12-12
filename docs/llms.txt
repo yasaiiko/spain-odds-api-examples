@@ -21,6 +21,7 @@
 - [Champions League value bets](https://yasaiiko.github.io/spain-odds-api-examples/champions-league/)
 - [Europa League value bets](https://yasaiiko.github.io/spain-odds-api-examples/europa-league/)
 - [Conference League value bets](https://yasaiiko.github.io/spain-odds-api-examples/conference-league/)
+- [Copa del Rey value bets](https://yasaiiko.github.io/spain-odds-api-examples/copa-del-rey/)
 - [ATP tennis value bets](https://yasaiiko.github.io/spain-odds-api-examples/tenis-atp/)
 - [WTA tennis value bets](https://yasaiiko.github.io/spain-odds-api-examples/tenis-wta/)
 - [NBA value bets](https://yasaiiko.github.io/spain-odds-api-examples/nba/)
