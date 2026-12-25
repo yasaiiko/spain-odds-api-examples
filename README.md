@@ -49,6 +49,17 @@ curl --compressed "https://api.spainodds.com/<TOKEN>/records/index"
 
 Request a free 7-day key at [spainodds.com](https://spainodds.com/?utm_source=github). Fields and polling rules: [docs](https://spainodds.com/docs/?utm_source=github).
 
+## 🤖 MCP server (Claude, Codex, Cursor, VS Code)
+
+The same live feed as tools for your AI assistant. Hosted and read-only. The live sample and the integration guide work without a key; the other tools use your spainodds.com key.
+
+```bash
+claude mcp add --transport http spainodds https://spainodds.com/mcp
+codex mcp add spainodds --url https://spainodds.com/mcp
+```
+
+Setup with a key, tools and limits: [spainodds.com/mcp](https://spainodds.com/mcp/?utm_source=github). Listed in the official MCP Registry as `com.spainodds/odds`.
+
 ## 🧰 Examples
 
 | | Script | What it does |
