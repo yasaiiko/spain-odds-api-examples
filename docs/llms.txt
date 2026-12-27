@@ -15,6 +15,7 @@
 - [Championship value bets](https://yasaiiko.github.io/spain-odds-api-examples/championship/)
 - [Serie A value bets](https://yasaiiko.github.io/spain-odds-api-examples/serie-a/)
 - [Bundesliga value bets](https://yasaiiko.github.io/spain-odds-api-examples/bundesliga/)
+- [Ligue 1 value bets](https://yasaiiko.github.io/spain-odds-api-examples/ligue-1/)
 - [Eredivisie value bets](https://yasaiiko.github.io/spain-odds-api-examples/eredivisie/)
 - [Primeira Liga value bets](https://yasaiiko.github.io/spain-odds-api-examples/primeira-liga/)
 - [Champions League value bets](https://yasaiiko.github.io/spain-odds-api-examples/champions-league/)
