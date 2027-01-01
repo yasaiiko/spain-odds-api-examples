@@ -20,6 +20,8 @@
 - [Primeira Liga value bets](https://yasaiiko.github.io/spain-odds-api-examples/primeira-liga/)
 - [Champions League value bets](https://yasaiiko.github.io/spain-odds-api-examples/champions-league/)
 - [Europa League value bets](https://yasaiiko.github.io/spain-odds-api-examples/europa-league/)
+- [ATP tennis value bets](https://yasaiiko.github.io/spain-odds-api-examples/tenis-atp/)
+- [WTA tennis value bets](https://yasaiiko.github.io/spain-odds-api-examples/tenis-wta/)
 - [NBA value bets](https://yasaiiko.github.io/spain-odds-api-examples/nba/)
 - [EuroLeague value bets](https://yasaiiko.github.io/spain-odds-api-examples/euroliga/)
 - [Liga ACB value bets](https://yasaiiko.github.io/spain-odds-api-examples/acb/)
